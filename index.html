@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#07060a" />
+    <meta name="description" content="A living 3D rose built from 22,186 expressions of love in 117 languages." />
+    <meta property="og:title" content="Language of Love — 3D Rose" />
+    <meta property="og:description" content="22,186 words. 117 languages. One feeling." />
+    <title>Language of Love — 3D Rose</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="browser-bar" aria-label="Demo header">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <div class="window-title">Language_of_Love <span>— Three.js / WebGL</span></div>
+        <div class="window-version">LIVE CANVAS <b>●</b></div>
+      </div>
+
+      <main class="stage">
+        <canvas id="scene" aria-label="Interactive 3D rose made from multilingual text"></canvas>
+        <div class="vignette" aria-hidden="true"></div>
+
+        <section class="metrics" aria-label="Artwork statistics">
+          <div class="metric"><strong>22,186</strong><span>WORDS OF LOVE</span></div>
+          <div class="metric-divider"></div>
+          <div class="metric"><strong>117</strong><span>LANGUAGES</span></div>
+        </section>
+
+        <div class="top-note"><span class="live-dot"></span> A feeling, translated 117 ways</div>
+
+        <section class="caption" aria-live="polite">
+          <div class="caption-kicker">SOMEWHERE IN THE WORLD</div>
+          <div id="phrase" class="phrase">I love you</div>
+          <div id="language" class="language-name">ENGLISH</div>
+        </section>
+
+        <div class="instruction"><span class="mouse-icon">⌖</span> DRAG TO ROTATE <span class="instruction-separator">·</span> SCROLL TO EXPLORE</div>
+
+        <div class="control-panel" aria-label="Rose controls">
+          <button id="zoom-in-button" class="control-button" type="button" title="Zoom closer">ZOOM +</button>
+          <button id="zoom-out-button" class="control-button" type="button" title="Zoom farther away">ZOOM −</button>
+          <button id="detail-button" class="control-button" type="button" title="Jump to a close view of the words">FOCUS WORDS</button>
+          <button id="pause-button" class="control-button" type="button" title="Pause or resume automatic rotation">PAUSE ROTATION</button>
+          <button id="reset-button" class="control-button reset-button" type="button" title="Reset camera and rose position">RESET VIEW</button>
+        </div>
+
+        <footer class="footer-note">
+          <span>LOVE HAS NO LANGUAGE.</span>
+          <span class="footer-subtitle">Yet every language knows how to express it.</span>
+        </footer>
+        <div id="loading" class="loading"><span class="loader"></span><span>GROWING THE ROSE</span></div>
+        <div id="webgl-warning" class="webgl-warning" hidden>Your browser could not start WebGL. Please open this experience in an up-to-date browser with hardware acceleration enabled.</div>
+      </main>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
